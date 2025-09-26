@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #21c758;
+  padding: 10px;
+}
+
+header h1{
+    text-transform: capitalize;
+}
+
+header nav ul {
+  display: flex;
+  gap: 12px;
+  list-style-type: none;
+}
+
+header nav ul a{
+    text-decoration :none ;
+    color: aliceblue;
+}
